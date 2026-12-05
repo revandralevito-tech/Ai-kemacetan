@@ -1,0 +1,7 @@
+training/data/
+training/rekaman/
+training/runs/
+training/logs/
+*.pt
+*.mp4
+*.cache
